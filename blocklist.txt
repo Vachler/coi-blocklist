@@ -1,7 +1,7 @@
 # ===============================================================
 # NÁZEV: Blocklist rizikových e-shopů (zdroj COI.cz)
-# AKTUALIZOVÁNO: 30.11.2026 04:56
-# POČET POLOŽEK: 1377
+# AKTUALIZOVÁNO: 01.12.2026 12:50
+# POČET POLOŽEK: 1400
 # FORMÁT: AdGuard / uBlock Origin / Pi-hole
 # EXPIRES: 1 days
 # PROJEKT: https://github.com/Vachler/Blocklist-podvodnych-obchodu-CR
@@ -46,6 +46,7 @@ adnet99.com/pr/bactefortleadbit8medpapilomiwheelcz/?sub1=8ccf0ee4e96351d08739b9e
 ||airupczechrepublics.top^
 ||airydress.com^
 ||aizhongzhou.com^
+||aklohol.cz^
 ||alena-praha.cz^
 ||alimoder.com^
 ||alo-yoga.cz^
@@ -73,6 +74,7 @@ archive.ulaanbaatar.mn/curl/m4/
 ||arctiqo.cz^
 ||ariat.cz^
 ||armedangels.cz^
+||artoftop.top^
 ||asics-outlet.cz^
 ||asicscz.com^
 ||asicspraha.com^
@@ -201,6 +203,7 @@ centrumnavyku.cz/obchod
 ||cisteucho.cz^
 ||cisticisvet.com^
 ||citymall.club^
+||clairemode.com^
 ||clara-praha.cz^
 ||clarella.cz^
 ||clarkscz.cz^
@@ -210,6 +213,7 @@ centrumnavyku.cz/obchod
 ||clothmoren.com^
 ||cloudcheats.cc^
 ||coachcz.cz^
+||coesses.com^
 ||comme-des-garcons.cz^
 communityoffersdaily.com/420/nttwbv2/
 ||compovex.com^
@@ -262,6 +266,7 @@ cz.irecommendz.com/review/artroser/
 ||cz.landevrv.com^
 cz.lekarskereporteri24.com/article/weightloss_cz/prulom-v-boji-s-obezitou/
 ||cz.memorylight.eu^
+||cz.modernpack.shop^
 ||cz.nanovein.eu^
 ||cz.onlinecheap2021.ru^
 ||cz.smartservemall.com^
@@ -299,6 +304,7 @@ cz1.alfazv.com/?tid=63035c89005b7a4bc00d2165&c=cz
 ||czechautodily.com^
 ||czechchildren.eu^
 ||czechfafatop.shop^
+||czechfurryliving.com^
 ||czechsecond-handmall.shop^
 ||czechsiksilk.com^
 ||czechstores.top^
@@ -312,6 +318,7 @@ cz1.alfazv.com/?tid=63035c89005b7a4bc00d2165&c=cz
 ||czoline.com^
 ||czrituals.shop^
 ||czsale.2021shoponline.com^
+||czwoox.shop^
 ||czyogashop.com^
 dailygizmoshop.com/black-curtain-cz
 ||damecbd.eu^
@@ -334,6 +341,7 @@ dailygizmoshop.com/black-curtain-cz
 ||designbydlenistore.com^
 ||dessove.shop^
 ||detnnd.shop^
+||detskyprodej.com^
 ||deuters.cz^
 ||devorie.com^
 ||dfyne.cz^
@@ -357,6 +365,7 @@ dailygizmoshop.com/black-curtain-cz
 ||dotcurlyis.com^
 ||dresashop.com^
 ||drevopelety.eu^
+||drivecz.com^
 ||drmartenscs.myshoplaza.com^
 ||drmartenscz.cz^
 ||drmartensczshops.cz^
@@ -513,6 +522,7 @@ health-spa-award.com/czp1/
 ||homegaden.com^
 ||hoodrichcz.cz^
 ||horse-feath.shop^
+||horsefeatherswear.shop^
 hot-shopping-review.com/420/prolesanpure-med-m/gps/
 ||hover-cz.com^
 ||hranatost.cz^
@@ -611,6 +621,7 @@ klinikaliberec.cz/lekarna
 ||korvanis.com^
 ||kosile.shop^
 ||koupelnapro.com^
+||kovaniprofi.com^
 ||kovdirect.com^
 ||kovexcz.store^
 ||kraffler.lol^
@@ -738,6 +749,7 @@ lzztcbuj.bestremedyforpeople.com/
 ||matstavba.com^
 ||mazlickof.cz^
 ||mc-go.ml^
+||meatfly.shop^
 ||med-care24.com^
 ||medgroup.club^
 ||medvidekterapie.cz^
@@ -774,6 +786,7 @@ mistrkutil.com/cs-cz
 ||moda-ostrava.com^
 ||modamilacek.cz^
 ||modaopava.cz^
+||modelarskyraj.com^
 ||modelspart.com^
 ||modni-ostrava.cz^
 ||modnidumpraha.cz^
@@ -919,6 +932,7 @@ patchoz.com/cz
 ||pavluvkoutek.cz^
 ||pclvg.shop^
 ||pdrevo-mrackova.com^
+||peletovydum.cz^
 ||pelety-a-drevo.com^
 ||pelety-brikety.eu^
 ||pelety-slany.com^
@@ -928,6 +942,7 @@ patchoz.com/cz
 ||perla-brno.cz^
 ||perlapraha.com^
 ||petra-praha.com^
+||petrabutikpraha.cz^
 ||petrjana.cz^
 ||pilarie.com^
 ||pimt.cz^
@@ -950,11 +965,13 @@ poliklinikakolbenova.cz/lekarna/
 ||posledniplan.cz^
 ||potah-zidle.cz^
 ||powerglasses.co.uk^
+||powermechparts.com^
 ||pradacz.cz^
 ||prag-outlet.com^
 ||pragagear.com^
 ||praganoire.cz^
 ||praguemanufacturer.vip^
+||praha-chic.com^
 ||praha-couture.com^
 ||prahaatelier.cz^
 ||prahakrasa.com^
@@ -985,6 +1002,7 @@ praiseglories.info/12-zpusobu-jak-vytvorit-a-take-rozvijet-profesionalni-schopno
 ||pyrozeus.com^
 ||qeecra.com^
 qsggh.com/ccrywyc
+||quarrycorner.com^
 ||querid.top^
 ||quibikex.com^
 ||rabat8.shop^
@@ -1087,7 +1105,6 @@ sidushe.com/d.php?product_id=cljjpmf&amp;pp=0&amp;epik=dj0yjnu9os1wsgh6ejjjbu43o
 ||sikstylpraha.cz^
 ||silkiee.cz^
 ||simaginaryoir.shop^
-||simastar.co^
 ||simek-praha.com^
 ||simonaostrava.com^
 ||simonapraha.cz^
@@ -1102,8 +1119,8 @@ sjuy.store/
 ||skyeyes.shop^
 ||slancks.com^
 ||sleva24.cz^
-||slevakupon.cz^
 ||smoce.shop^
+||snadna-vytvarka.impultienda.ar^
 ||sneakersonmars.eu^
 ||sneakroll.cz^
 ||snowclava.store^
@@ -1158,6 +1175,7 @@ superbinvest.com/leos-mares-investuje-15-milionu-eur-do-startupu-a-rika-ze-zde-s
 ||supertore.com^
 ||suukne.shop^
 ||svetbublinek.cz^
+||svetmodelu.com^
 ||svetnastroju.com^
 ||svoboda-moda.cz^
 ||svoboda-praha.cz^
@@ -1176,6 +1194,7 @@ superbinvest.com/leos-mares-investuje-15-milionu-eur-do-startupu-a-rika-ze-zde-s
 ||tazwmzvy.newhealthcarenow.com^
 techdigital.live/blog.php?post=8xly02h9cp6kzm8kvid7&px=aw-11377437226/f4wzcpvul_uyekrul7eq%27&wd=prettyintelligent.live&keyword=investice&gclid=cjwkcaiag9urbhb_eiwagw88mb2zpvwo7iidfdk5k9xze0kb8rybnwnjsemnbxvcvuweum56umrpohoceaeqavd_bwe
 ||technickenaradi.com^
+||technostav.com^
 ||tek-drevo.cz^
 ||tempotime.cz^
 ||teniskyhokaoneone.sk^
@@ -1258,6 +1277,7 @@ uspesnirodice.com/store
 ||uyyukityrty.shop^
 ||uzi.la^
 ||vacanez.com^
+||valeriepraha.com^
 ||valeroil.shop^
 ||valitoshop.com^
 ||vans-cz.cz^
@@ -1270,6 +1290,7 @@ uspesnirodice.com/store
 ||vcmmsai.com^
 ||vejaeshop.cz^
 ||velaromoda.cz^
+||veliory.com^
 ||velorapraha.cz^
 ||velvetvogue.cz^
 ||ventisvision.com^
@@ -1305,6 +1326,7 @@ uspesnirodice.com/store
 ||vsintace.top^
 ||vxqhb.com^
 ||vybe.cz^
+||vymalovano.com^
 ||vypestujto.webnode.cz^
 ||wanderheat.com^
 ||wassupsneakers.de^
@@ -1335,6 +1357,7 @@ worldtriviacenter.com/420/movenol2-m-med/gps/
 ||xlnuu.com^
 ||xmredmi.shop^
 ||xxlobchod.com^
+||yankeeit.shop^
 ||yexard.com^
 ||yiqwniz.com^
 ||yogaalocz.com^
