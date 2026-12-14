@@ -1,6 +1,6 @@
 # ===============================================================
 # NÁZEV: Blocklist rizikových e-shopů (zdroj COI.cz)
-# AKTUALIZOVÁNO: 13.12.2026 10:40
+# AKTUALIZOVÁNO: 14.12.2026 11:24
 # POČET POLOŽEK: 1425
 # FORMÁT: AdGuard / uBlock Origin / Pi-hole
 # EXPIRES: 1 days
