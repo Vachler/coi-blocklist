@@ -1,7 +1,7 @@
 # ===============================================================
 # NÁZEV: Blocklist rizikových e-shopů (zdroj COI.cz)
-# AKTUALIZOVÁNO: 19.12.2026 02:58
-# POČET POLOŽEK: 1425
+# AKTUALIZOVÁNO: 20.12.2026 02:43
+# POČET POLOŽEK: 1449
 # FORMÁT: AdGuard / uBlock Origin / Pi-hole
 # EXPIRES: 1 days
 # PROJEKT: https://github.com/Vachler/Blocklist-podvodnych-obchodu-CR
@@ -58,6 +58,7 @@ adnet99.com/pr/bactefortleadbit8medpapilomiwheelcz/?sub1=8ccf0ee4e96351d08739b9e
 ||altracz.com^
 ||altrarunnerscz.com^
 ||altrarunningcz.cz^
+||alvorocz.com^
 ||ameliapraha.com^
 ||ameliapraha.cz^
 ||amilara.com^
@@ -159,6 +160,7 @@ besttovarsale.com/page/605cf8f3cfe5036e41bbe16a244f9cde0cd91ba0/
 ||briarprovisions.com^
 ||bricklaska.com^
 ||bricoshopper.com^
+||briketypelety.cz^
 ||briskrd.com^
 ||brooksrunning-cz.com^
 ||bsavages.monster^
@@ -321,6 +323,7 @@ cz1.alfazv.com/?tid=63035c89005b7a4bc00d2165&c=cz
 ||czk-hover.com^
 ||czkolo.com^
 ||czmadwrap.store^
+||czmoira.shop^
 ||czoline.com^
 ||czrituals.shop^
 ||czsale.2021shoponline.com^
@@ -338,6 +341,7 @@ dailygizmoshop.com/black-curtain-cz
 ||datalistshop.com^
 ||dc-shoes.cz^
 ||dcczech.com^
+||dcshoesoutlet.cz^
 ||ddcd8.shop^
 ||ddsad.shop^
 ||dealsllovers.com^
@@ -408,6 +412,7 @@ ducon.space/cs
 ||eshopaut.com^
 ||esprit-cz.cz^
 ||essenzaluxcz.com^
+||etacz.shop^
 ||ethikaboxerky.cz^
 ||ethingclom.monster^
 ||eu-notino.shop^
@@ -476,6 +481,7 @@ fikldas-invest.pro/
 ||geoxczeshop.cz^
 getfityourbody.com/420/levasanmaz-med-m/gps/
 ||getmerbix.store^
+||getnemuvia.com^
 ||getshift.shop^
 ||giciedd.monster^
 ||giftday.cz^
@@ -517,6 +523,7 @@ health-spa-award.com/czp1/
 ||hello-deals.com^
 ||hgdfcb.shop^
 ||hiousserp.monster^
+||hirituals.shop^
 ||hitechsaver.com^
 ||hlubokamysl.cz^
 ||hobby-eshop.cz^
@@ -621,6 +628,7 @@ infoscrolling.com/420/taneralpro2-sakura/gps/
 klinikaliberec.cz/lekarna
 ||kmd-pelety.com^
 ||knihokapsa.shop^
+||knihystore.shop^
 ||kobiecamoda.shop^
 ||kocicisrdce.eu^
 ||kodykuponu.com^
@@ -694,6 +702,7 @@ lingfluent.com/cs/
 ||lnkuefeo.newherbalfito.com^
 ||lnvxnxso.sourcesphyto.com^
 ||loapmarkets.shop^
+||loapshop.top^
 ||lodni-dily.com^
 loftyteam.com/normalife_cr/
 ||longchampczeshop.cz^
@@ -798,6 +807,7 @@ mistrkutil.com/cs-cz
 ||modamilacek.cz^
 ||modaopava.cz^
 ||modelarskyraj.com^
+||modelarstvi.com^
 ||modelspart.com^
 ||modni-ostrava.cz^
 ||modnidumpraha.cz^
@@ -821,6 +831,7 @@ muama-enence.net/enence/cz/001d1w/index.html
 ||mvqwlk.com^
 mycpagettipotok2.com/tlwt/l/
 ||myfurtag.cz^
+||mykakiya.com^
 ||myneedoh.cz^
 mynutraresearch.com/new-detonic-cz-1/
 ||nabytekcz.com^
@@ -865,6 +876,7 @@ nirt.co.uk/cs/artroser/
 ||noluva.cz^
 ||noolacz.eu^
 ||nordictrack.site^
+||nordiva-se.com^
 ||norelloo.com^
 ||normoons.com^
 ||norvapraha.cz^
@@ -959,6 +971,7 @@ patchoz.com/cz
 ||pepejeanseshopcz.cz^
 ||perla-brno.cz^
 ||perlapraha.com^
+||perovytrek.deals^
 ||petra-praha.com^
 ||petrabutikpraha.cz^
 ||petrjana.cz^
@@ -1061,6 +1074,7 @@ rickerfriends.org/kingstown-zaluje-vitkovu-cpi-kvuli-udajnym-pomluvam-v-mediich/
 ||roborocks.cz^
 ||rodinnepoklady.com^
 ||roikonggaodian.com^
+||romanatelier.com^
 rondlysecj.club/96dezs?utm_medium=paid&utm_source=fb&utm_id=120233837815840246&utm_content=120233837815880246&utm_term=120233837815930246&utm_campaign=120233837815840246&fbclid=iwy2xjawm13allehrua2flbqewagfkawqbqygj-ghejgee60f9dh8pzmnypr9rlzmraowxxmmxozxgraachtxlomppaljw4atjuc21ub0_aem_yfw5r-4dfnlfx7eljr-uoa
 ||rooren.com^
 ||rosella-fashion.com^
@@ -1167,6 +1181,7 @@ spagetlink.com/ttej/l/
 ||sqnlin07.shop^
 ||squishme.cz^
 ||sroilb.monster^
+||ssgjw.shop^
 ||stabiflex.pl^
 ||stainiro.com^
 ||stanleycup.cz^
@@ -1198,6 +1213,7 @@ superbinvest.com/leos-mares-investuje-15-milionu-eur-do-startupu-a-rika-ze-zde-s
 ||svetbublinek.cz^
 ||svetmodelu.com^
 ||svetnastroju.com^
+||svetoutdoor.com^
 ||svoboda-moda.cz^
 ||svoboda-praha.cz^
 ||swarovski-outlet.cz^
@@ -1206,6 +1222,7 @@ superbinvest.com/leos-mares-investuje-15-milionu-eur-do-startupu-a-rika-ze-zde-s
 ||swinimi.com^
 ||swisspower.cz^
 ||systemonl.xyz^
+||tabakprodej.com^
 ||taborterra.com^
 ||tacticalcz.com^
 ||tagkot.com^
@@ -1242,6 +1259,7 @@ thecivicpost.com/powersaver-cz?sub2=mkztqbk3ngddv7jj59wifmftmv
 ||tilak-cz.top^
 ||timeframed.art^
 ||tinnitus-harmony.com^
+||titankov24.cz^
 ||titaskin.com^
 ||tkccoyy.com^
 ||toniescesko.com^
@@ -1254,8 +1272,10 @@ thecivicpost.com/powersaver-cz?sub2=mkztqbk3ngddv7jj59wifmftmv
 ||topzahradabazen.com^
 ||tovar-promo.com^
 ||tpicashop.com^
+||tprea.lol^
 ||trapstar.cz^
 ||trapstarczeshop.cz^
+||treamco.shop^
 ||trevonia.com^
 ||trhbns.shop^
 ||tricatasesta.bigcartel.com^
@@ -1269,12 +1289,14 @@ thecivicpost.com/powersaver-cz?sub2=mkztqbk3ngddv7jj59wifmftmv
 ||tuckerandwelch.com^
 ||tuubkupp.newhealthylifes.com^
 ||tvincepro.lol^
+||tvorivamyslenka.com^
 ||tvujlek.cz^
 ||tyflogalerie.cz^
 ||tyr-cz.cz^
 ||tytyok.shop^
 ||uaqcx.shop^
 ||ubuy.cz^
+||ugg-cz.com^
 ||uggclub.myshoplaza.com^
 ||uggonline.myshoplaza.com^
 ||uggsale.myshoplaza.com^
@@ -1317,7 +1339,9 @@ uspesnirodice.com/store
 ||veliory.com^
 ||velorapraha.cz^
 ||velvetvogue.cz^
+||venaella.com^
 ||ventisvision.com^
+||ventorte.com^
 ||venumcz.cz^
 ||venusstore.shop^
 ||verapraha.com^
