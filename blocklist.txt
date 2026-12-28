@@ -1,7 +1,7 @@
 # ===============================================================
 # NÁZEV: Blocklist rizikových e-shopů (zdroj COI.cz)
-# AKTUALIZOVÁNO: 27.12.2026 03:16
-# POČET POLOŽEK: 1449
+# AKTUALIZOVÁNO: 28.12.2026 03:47
+# POČET POLOŽEK: 1448
 # FORMÁT: AdGuard / uBlock Origin / Pi-hole
 # EXPIRES: 1 days
 # PROJEKT: https://github.com/Vachler/Blocklist-podvodnych-obchodu-CR
@@ -1375,7 +1375,6 @@ uspesnirodice.com/store
 ||vsintace.top^
 ||vxqhb.com^
 ||vybe.cz^
-||vymalovano.com^
 ||vypestujto.webnode.cz^
 ||wanderheat.com^
 ||wassupsneakers.de^
